@@ -1,0 +1,44 @@
+{
+  "name": "register-scanner",
+  "version": "0.1.0",
+  "description": " GRA系统上报效率检查工具 - 检测重复上报、逻辑矛盾、低效上报行为",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "build": "echo 'No build step required for this project'",
+    "test": "jest --coverage",
+    "lint": "eslint src/ --ext .js"
+  },
+  "keywords": [
+    "hospital",
+    "gra",
+    "reporting",
+    "efficiency",
+    "duplicate-detection"
+  ],
+  "author": "XUNHUAN-MED",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "exceljs": "^4.4.0",
+    "express": "^4.18.2",
+    "express-fileupload": "^1.4.0",
+    "sheetjs": "^2.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.55.0",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4"
+  },
+  "jest": {
+    "coverageDirectory": "coverage",
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ],
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ]
+  }
+}

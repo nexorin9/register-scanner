@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+target/
+out/
+
+# Data and logs
+data/
+logs/
+tmp/
+temp/
+*.log
+*.tmp
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+
+# Round metadata (should not be in project subdirectory)
+score.json
+
+# Testing
+.nyc_output/
+
+# Build tools
+.rollupcache/
+.tsbuildinfo/
+
+# Documentation generation
+docs/_build/
+
+# Temporary files
+*.bak
+*.swp
+*~

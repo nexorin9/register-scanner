@@ -1,0 +1,354 @@
+/* 全局变量定义 - 主题 */ :root {
+  --el-color-primary: #409eff;
+  --el-color-success: #67c23a;
+  --el-color-warning: #e6a23c;
+  --el-color-danger: #f56c6c;
+  --el-color-info: #909399;
+
+  --el-bg-color: #f5f7fa;
+  --el-bg-color-hover: #ecf5ff;
+
+  --el-text-color-primary: #303133;
+  --el-text-color-regular: #606266;
+  --el-text-color-secondary: #909399;
+
+  --el-border-color: #dcdfe6;
+  --el-border-color-hover: #c0c4cc;
+
+  --el-fill-color: #f0f2f5;
+  --el-fill-color-light: #f5f7fa;
+
+  --el-box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  --el-box-shadow-light: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* 暗色主题 */ .dark-theme {
+  --el-bg-color: #1f1f1f;
+  --el-bg-color-hover: #3a3a3a;
+  --el-text-color-primary: #e5e5e5;
+  --el-text-color-regular: #b0b0b0;
+  --el-text-color-secondary: #888888;
+  --el-border-color: #444444;
+  --el-border-color-hover: #555555;
+  --el-fill-color: #2a2a2a;
+  --el-fill-color-light: #323232;
+}
+
+/* 基础布局 */ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--el-text-color-primary);
+  background-color: var(--el-bg-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* 应用容器 */ .app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 头部 */ .app-header {
+  background-color: var(--el-bg-color);
+  border-bottom: 1px solid var(--el-border-color);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--el-color-primary);
+}
+
+/* 侧边栏 */ .app-sidebar {
+  background-color: var(--el-bg-color);
+  border-right: 1px solid var(--el-border-color);
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0;
+}
+
+.sidebar-menu {
+  border: none;
+  background: transparent;
+}
+
+.sidebar-menu.el-menu-item,
+.sidebar-menu.el-menu-submenu__title {
+  color: var(--el-text-color-regular);
+}
+
+.sidebar-menu.el-menu-item:hover,
+.sidebar-menu.el-menu-item.is-active {
+  color: var(--el-color-primary);
+  background-color: var(--el-bg-color-hover);
+}
+
+/* 统计卡片 */ .sidebar-stats {
+  padding: 20px 15px;
+  border-top: 1px solid var(--el-border-color);
+  margin-top: auto;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.stat-item:last-child {
+  margin-bottom: 0;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--el-text-color-secondary);
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--el-text-color-primary);
+}
+
+.stat-value.status-danger {
+  color: var(--el-color-danger);
+}
+
+.stat-value.status-warning {
+  color: var(--el-color-warning);
+}
+
+.stat-value.status-success {
+  color: var(--el-color-success);
+}
+
+/* 主内容区 */ .app-main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background-color: var(--el-bg-color);
+}
+
+/* 视图内容 */ .view-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* 卡片通用 */ .el-card {
+  background-color: var(--el-bg-color);
+  border-color: var(--el-border-color);
+  margin-bottom: 20px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* 统计卡片 */ .stat-card {
+  text-align: center;
+}
+
+.stat-card-content .stat-value {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.stat-card-content .stat-label {
+  font-size: 14px;
+}
+
+/* 上传区域 */ .upload-card {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.upload-dragger {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.upload-dragger .el-icon {
+  color: var(--el-color-primary);
+  margin-bottom: 20px;
+}
+
+.upload-dragger p {
+  font-size: 16px;
+  color: var(--el-text-color-primary);
+  margin-bottom: 10px;
+}
+
+.file-info {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: var(--el-fill-color-light);
+  border-radius: 8px;
+}
+
+.file-name {
+  font-weight: 600;
+  color: var(--el-text-color-primary);
+}
+
+.file-size {
+  font-size: 12px;
+  color: var(--el-text-color-secondary);
+}
+
+.mt-3 {
+  margin-top: 1rem;
+}
+
+/* 表格 */ .el-table {
+  background-color: var(--el-bg-color);
+}
+
+.el-table :deep(.el-table__header th) {
+  background-color: var(--el-fill-color-light);
+  color: var(--el-text-color-primary);
+}
+
+.el-table :deep(.el-table__body tr:hover td) {
+  background-color: var(--el-bg-color-hover);
+}
+
+/* 路由导航 */ .el-menu--horizontal {
+  border-bottom: none;
+}
+
+/* 问题详情 */ .record-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: var(--el-fill-color-light);
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+.record-period {
+  color: var(--el-color-primary);
+  font-weight: 600;
+}
+
+.record-dept {
+  color: var(--el-text-color-secondary);
+  margin: 0 10px;
+}
+
+.record-metric {
+  color: var(--el-text-color-regular);
+}
+
+.record-value {
+  color: var(--el-color-success);
+  font-weight: 600;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid var(--el-border-color);
+}
+
+/* 导出选项 */ .export-option {
+  cursor: pointer;
+  text-align: center;
+  padding: 30px 20px;
+  border: 1px solid var(--el-border-color);
+  transition: all 0.3s;
+  border-radius: 8px;
+}
+
+.export-option:hover {
+  border-color: var(--el-color-primary);
+  box-shadow: var(--el-box-shadow-light);
+}
+
+.export-icon {
+  margin-bottom: 15px;
+  color: var(--el-color-primary);
+}
+
+.export-option h4 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.export-option el-text {
+  font-size: 12px;
+}
+
+/* 效率问题分类 - 图表 */ .chart-container {
+  width: 100%;
+}
+
+/* 状态标签 */ .el-tag {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+/* 按钮组 */ .el-button-group {
+  display: flex;
+  gap: 5px;
+}
+
+/* 动画 */ .fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* 响应式 */ @media (max-width: 768px) {
+  .app-sidebar {
+    display: none;
+  }
+
+  .header-title {
+    font-size: 16px;
+  }
+}

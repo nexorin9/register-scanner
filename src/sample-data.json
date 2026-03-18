@@ -1,0 +1,278 @@
+{
+  "records": [
+    {
+      "id": "REC-001",
+      "period": "2025-01",
+      "department": "门诊部",
+      "departmentCode": "OP-001",
+      "metricId": "M001",
+      "metricName": "门诊人次",
+      "projectCode": "PRJ-2025-001",
+      "value": 15230,
+      "timestamp": "2025-02-05T10:30:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-002",
+      "period": "2025-02",
+      "department": "门诊部",
+      "departmentCode": "OP-001",
+      "metricId": "M001",
+      "metricName": "门诊人次",
+      "projectCode": "PRJ-2025-001",
+      "value": 15235,
+      "timestamp": "2025-03-05T14:20:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-003",
+      "period": "2025-03",
+      "department": "门诊部",
+      "departmentCode": "OP-001",
+      "metricId": "M001",
+      "metricName": "门诊人次",
+      "projectCode": "PRJ-2025-001",
+      "value": 15240,
+      "timestamp": "2025-04-05T09:15:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-004",
+      "period": "2025-01",
+      "department": "财务科",
+      "departmentCode": "FIN-001",
+      "metricId": "M002",
+      "metricName": "门诊收入",
+      "projectCode": "PRJ-2025-002",
+      "value": 4569000,
+      "timestamp": "2025-02-10T11:00:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-005",
+      "period": "2025-01",
+      "department": "财务科",
+      "departmentCode": "FIN-001",
+      "metricId": "M003",
+      "metricName": "住院收入",
+      "projectCode": "PRJ-2025-002",
+      "value": 8230000,
+      "timestamp": "2025-02-10T11:05:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-006",
+      "period": "2025-01",
+      "department": "财务科",
+      "departmentCode": "FIN-001",
+      "metricId": "M004",
+      "metricName": "总收入",
+      "projectCode": "PRJ-2025-002",
+      "value": 10500000,
+      "timestamp": "2025-02-10T11:10:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-007",
+      "period": "2025-02",
+      "department": "药房",
+      "departmentCode": "PHarm-001",
+      "metricId": "M005",
+      "metricName": "药品收入",
+      "projectCode": "PRJ-2025-003",
+      "value": 3200000,
+      "timestamp": "2025-03-10T16:30:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-008",
+      "period": "2025-02",
+      "department": "药房",
+      "departmentCode": "PHarm-001",
+      "metricId": "M005",
+      "metricName": "药品收入",
+      "projectCode": "PRJ-2025-003",
+      "value": 3500000,
+      "timestamp": "2025-03-12T10:20:00Z",
+      "version": 2,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-009",
+      "period": "2025-02",
+      "department": "药房",
+      "departmentCode": "PHarm-001",
+      "metricId": "M005",
+      "metricName": "药品收入",
+      "projectCode": "PRJ-2025-003",
+      "value": 3150000,
+      "timestamp": "2025-03-14T14:45:00Z",
+      "version": 3,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-010",
+      "period": "2025-02",
+      "department": "药房",
+      "departmentCode": "PHarm-001",
+      "metricId": "M005",
+      "metricName": "药品收入",
+      "projectCode": "PRJ-2025-003",
+      "value": 3250000,
+      "timestamp": "2025-03-16T09:30:00Z",
+      "version": 4,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-011",
+      "period": "2025-01",
+      "department": "检验科",
+      "departmentCode": "LAB-001",
+      "metricId": "M006",
+      "metricName": "检查检验人次",
+      "projectCode": "PRJ-2025-004",
+      "value": 8500,
+      "timestamp": "2025-02-08T08:45:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-012",
+      "period": "2025-02",
+      "department": "检验科",
+      "departmentCode": "LAB-001",
+      "metricId": "M006",
+      "metricName": "检查检验人次",
+      "projectCode": "PRJ-2025-004",
+      "value": 42500,
+      "timestamp": "2025-03-08T09:00:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-013",
+      "period": "2025-01",
+      "department": "住院部",
+      "departmentCode": "IP-001",
+      "metricId": "M007",
+      "metricName": "出院人数",
+      "projectCode": "PRJ-2025-005",
+      "value": 1250,
+      "timestamp": "2025-02-15T10:00:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-014",
+      "period": "2025-02",
+      "department": "住院部",
+      "departmentCode": "IP-001",
+      "metricId": "M007",
+      "metricName": "出院人数",
+      "projectCode": "PRJ-2025-005",
+      "value": 1260,
+      "timestamp": "2025-03-15T10:30:00Z",
+      "version": 1,
+      "status": "已提交"
+    },
+    {
+      "id": "REC-015",
+      "period": "2025-03",
+      "department": "住院部",
+      "departmentCode": "IP-001",
+      "metricId": "M007",
+      "metricName": "出院人数",
+      "projectCode": "PRJ-2025-005",
+      "value": 1270,
+      "timestamp": "2025-04-15T11:00:00Z",
+      "version": 1,
+      "status": "已提交"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "M001",
+      "name": "门诊人次",
+      "category": "门诊",
+      "unit": "人次",
+      "constraints": {
+        "min": 0,
+        "integer": true
+      },
+      "relatedMetrics": ["M002", "M006"]
+    },
+    {
+      "id": "M002",
+      "name": "门诊收入",
+      "category": "财务",
+      "unit": "元",
+      "constraints": {
+        "min": 0,
+        "integer": true
+      },
+      "relatedMetrics": ["M001", "M006"]
+    },
+    {
+      "id": "M003",
+      "name": "住院收入",
+      "category": "财务",
+      "unit": "元",
+      "constraints": {
+        "min": 0,
+        "integer": true
+      },
+      "relatedMetrics": ["M007", "M006"]
+    },
+    {
+      "id": "M004",
+      "name": "总收入",
+      "category": "财务",
+      "unit": "元",
+      "constraints": {
+        "min": 0,
+        "integer": true
+      },
+      "relatedMetrics": ["M002", "M003"]
+    },
+    {
+      "id": "M005",
+      "name": "药品收入",
+      "category": "药品",
+      "unit": "元",
+      "constraints": {
+        "min": 0,
+        "integer": true
+      },
+      "relatedMetrics": []
+    },
+    {
+      "id": "M006",
+      "name": "检查检验人次",
+      "category": "检查",
+      "unit": "人次",
+      "constraints": {
+        "min": 0,
+        "integer": true
+      },
+      "relatedMetrics": []
+    },
+    {
+      "id": "M007",
+      "name": "出院人数",
+      "category": "住院",
+      "unit": "人",
+      "constraints": {
+        "min": 0,
+        "integer": true
+      },
+      "relatedMetrics": ["M003", "M004"]
+    }
+  ]
+}
